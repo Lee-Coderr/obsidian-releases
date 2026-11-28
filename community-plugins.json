@@ -77054,5 +77054,12 @@
     "author": "alcatrazyu",
     "description": "Import OneNote notebooks as Markdown from OneDrive, a OneDrive download or a OneNote for Windows export, with highlights, links, attachments, printouts and handwriting kept, and bring in later changes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alcatrazyu/onenote-ferry"
+  },
+  {
+    "id": "inkmark",
+    "name": "InkMark",
+    "author": "Lee-Coderr",
+    "description": "Underline comments stored beside your notes, with an optional local API for AI.",
+    "repo": "Lee-Coderr/inkmark"
   }
 ]
